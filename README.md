@@ -203,6 +203,11 @@ npm run build
 
 Test fixtures are synthetic. Never commit a real chat.
 
+## Related
+
+- [`whatsapp-export-mcp`](https://github.com/samrodrigues/whatsapp-export-mcp): an MCP server built on this package, so Claude Desktop, Cursor and other clients can search and read an export through tools.
+- [`whatsapp-export-skills`](https://github.com/samrodrigues/whatsapp-export-skills): a Claude skill that uses this package to answer questions about a chat with citations, build timelines and sort the media.
+
 ## License
 
 MIT © Sam Rodrigues
