@@ -1,0 +1,65 @@
+{
+  "name": "whatsapp-export-reader",
+  "version": "0.1.0",
+  "description": "Read WhatsApp chat exports (.zip or .txt, iOS and Android) into structured messages, Markdown, JSON or CSV. Handles attachments, re-zipped Windows archives and day/month order.",
+  "keywords": [
+    "whatsapp",
+    "whatsapp-export",
+    "whatsapp-chat",
+    "chat-export",
+    "whatsapp-parser",
+    "export-chat",
+    "markdown",
+    "csv",
+    "parser",
+    "cli"
+  ],
+  "homepage": "https://github.com/samrodrigues/whatsapp-export-reader#readme",
+  "bugs": {
+    "url": "https://github.com/samrodrigues/whatsapp-export-reader/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/samrodrigues/whatsapp-export-reader.git"
+  },
+  "license": "MIT",
+  "author": "Sam Rodrigues",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "whatsapp-export-reader": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "dependencies": {
+    "yauzl": "^3.4.0",
+    "zlib-streams": "^1.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/yauzl": "^3.4.0",
+    "@types/yazl": "^3.3.1",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2",
+    "yazl": "^3.3.1"
+  }
+}
