@@ -1,5 +1,7 @@
 # whatsapp-export-reader
 
+[![test](https://github.com/samrodrigues/whatsapp-export-reader/actions/workflows/test.yml/badge.svg)](https://github.com/samrodrigues/whatsapp-export-reader/actions/workflows/test.yml) [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Read a WhatsApp chat export — the `.zip` or `.txt` you get from **Export chat** on iPhone or Android — into structured messages, Markdown, JSON or CSV. Runs locally, as a command-line tool or a Node.js library.
 
 ```bash
