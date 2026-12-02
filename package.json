@@ -1,6 +1,6 @@
 {
   "name": "whatsapp-export-reader",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Read WhatsApp chat exports (.zip or .txt, iOS and Android) into structured messages, Markdown, JSON or CSV. Handles attachments, re-zipped Windows archives and day/month order.",
   "keywords": [
     "whatsapp",
