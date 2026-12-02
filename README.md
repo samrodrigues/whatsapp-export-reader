@@ -171,7 +171,7 @@ The full story, with code for Python: [The WhatsApp export your zip library can'
 
 **Android:** open the chat, tap **⋮** → **More** → **Export chat**, then choose **Include media** or **Without media**. Step by step: [how to export a WhatsApp chat on Android](https://zap2doc.com/blog/how-to-export-whatsapp-android/).
 
-Choose the option with media if you want the photos and voice messages; without it the export only names the files.
+Choose the option with media if you want the photos and voice messages; without it, each attachment line becomes a placeholder such as `<Media omitted>` or `image omitted`, and the files are not in the export.
 
 ## FAQ
 
